@@ -1,0 +1,36 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environments
+.env
+.venv
+venv/
+ENV/
+env/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Project specific ignores
+chrome_profile/
+google_sheets_key.json
+*.log
+backend_*.log
+debug_errors.log
+research_cache.json
+googlesheets_cache.json
+
+# Local lead data
+hr_leads.csv
+test_leads.csv
+
+# Frontend
+node_modules/
+dist/
+dist-ssr/
+*.local
